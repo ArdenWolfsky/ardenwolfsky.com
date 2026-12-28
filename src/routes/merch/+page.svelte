@@ -19,8 +19,20 @@
 	alt="Arden logo"
 	width="300px"
 />
-<hr />
-<p>Want to support myself and rep the Arden Wolfsky brand? Here are the merch items!</p>
+<h2 class="fancy-heading">Cocktails from the Stable</h2>
+<CenteredImage
+	src="https://fenris-images.sfo3.cdn.digitaloceanspaces.com/products/cocktailslarge.jpg"
+	alt="Cocktails from the Stable"
+	width="300px"
+/>
+
+<p>30 NSFW/adult cocktail recipes with stunning, mouthwatering art by SigmaX. Drinks and art are based on some of the fandom's favorite kinks owo!</p>
+<div class="social-buttons">
+	<a href="https://bewere.net/product.php?id=1352">
+		<IconShoppingBag size={24} stroke={1.5} />
+		<span>Buy Now!</span>
+	</a>
+</div>
 
 <h2 class="fancy-heading">CorgiBeans Plushie</h2>
 <CenteredImage

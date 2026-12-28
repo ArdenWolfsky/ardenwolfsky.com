@@ -15,25 +15,27 @@
 
 <h1>Fursona</h1>
 <CenteredImage
-	src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/e4d1af52-aa85-4c98-81af-f541d898aa00/public"
-	alt="Arden sitting in front of a bridge waving at Anthrocon"
-	width="90%"
+	src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/7ffc0c60-1654-4b34-a79b-414959393800/public"
+	alt="Arden sitting on a dock waving"
+	caption="Photo by <a href='https://www.furtrack.com/user/AndromedusWolf/photography'>AndromedusWolf</a>",
 />
 <hr />
-<p>big gay wolf</p>
+<p>My fursona is a red wolf who frequented my dreams since I was a kid. The wolf would press his head to mine and then I would become him. His colors reflect my favorite season, fall, and my favorite things to work with as a pastry chef (coffee, chocolate, raspberry puree, and pastry cream).</p>
+
+<p>My fursuit is made by <a href="https://wilddogworks.com/">Wild Dog Works</a>.</p>
 
 <ImageRow
 	images={[
 		{
-			src: 'https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/16e3dffb-a92b-4ee3-f27e-45514515e900/public',
-			alt: 'Arden standing on a rock with paws up',
-			caption: "Photo by <a href='https:/hyper.lol/'>hyperdefined</a>",
+			src: 'https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/80e68a3f-96dd-4af7-e264-602c9e92c900/public',
+			alt: 'Arden leaning on a balcony',
+			caption: "Photo by <a href='https://www.furtrack.com/user/AndromedusWolf/photography'>AndromedusWolf</a>",
 			radius: '24px'
 		},
 		{
-			src: 'https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/6293766f-8cda-4588-2734-f2f633469c00/public',
-			alt: 'Arden leaning against a railing waving',
-			caption: "Photo by <a href='https:/hyper.lol/'>hyperdefined</a>",
+			src: 'https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/95dfaaf8-71d1-4425-7191-d917ac9c1200/public',
+			alt: 'Arden staring at you menacingly at a bar',
+			caption: "Photo by <a href='https://www.furtrack.com/user/AndromedusWolf/photography'>AndromedusWolf</a>",
 			radius: '24px'
 		}
 	]}

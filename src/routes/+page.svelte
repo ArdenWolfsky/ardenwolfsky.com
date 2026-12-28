@@ -46,14 +46,14 @@
 <div class="bordered-image">
 	<CenteredImage
 		src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/c8777c55-a86c-4691-ed84-656bc2de7d00/public"
-		alt="Arden in the woods"
+		alt="Arden in a champagne glass"
 		width="30%"
 	/>
 </div>
 
 <h1>Awoo!</h1>
 <p>
-	Cheers! I'm Arden Wolfsky, a fluffy, red wolf, Wolfsky hybrid who is a Pastry chef by day and
+	Cheers! I'm Arden Wolfsky, a fluffy, red wolf, Wolfsky who is a Pastry chef by day and
 	serves up custom cocktails by night! I am a classically trained Certified Executive Pastry chef
 	who specializes in chocolates, custom cakes, and unique dessert designs.
 </p>
