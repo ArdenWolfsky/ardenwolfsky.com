@@ -22,8 +22,7 @@
 <hr />
 <p>Want to support myself and rep the Arden Wolfsky brand? Here are the merch items!</p>
 
-<hr />
-<h2>CorgiBeans Plushie</h2>
+<h2 class="fancy-heading">CorgiBeans Plushie</h2>
 <CenteredImage
 	src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/a33fa2d4-f511-496a-cf49-f6ebaf1e6b00/public"
 	alt="Arden stirring a pot"
@@ -41,8 +40,7 @@
 		<span>Buy Now!</span>
 	</a>
 </div>
-<hr />
-<h2>Agent Ink Collection</h2>
+<h2 class="fancy-heading">Agent Ink Collection</h2>
 <CenteredImage
 	src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/d4519b41-8044-4063-d755-08c008d58600/public"
 	alt="Arden sticker"

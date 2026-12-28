@@ -43,6 +43,14 @@
 
 <Borders />
 
+<div class="bordered-image">
+	<CenteredImage
+		src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/c8777c55-a86c-4691-ed84-656bc2de7d00/public"
+		alt="Arden in the woods"
+		width="30%"
+	/>
+</div>
+
 <h1>Awoo!</h1>
 <p>
 	Cheers! I'm Arden Wolfsky, a fluffy, red wolf, Wolfsky hybrid who is a Pastry chef by day and
@@ -50,22 +58,28 @@
 	who specializes in chocolates, custom cakes, and unique dessert designs.
 </p>
 
-<div class="social-buttons">
-	{#each socials as social (social.name)}
-		<a href={social.url} target="_blank" rel="noopener noreferrer" title={social.name}>
-			<social.icon size={24} stroke={1.5} />
-			<span>{social.name}</span>
-		</a>
-	{/each}
+<div class="button-group">
+	<h2 class="fancy-heading">Socials</h2>
+	<div class="social-buttons">
+		{#each socials as social (social.name)}
+			<a href={social.url} target="_blank" rel="noopener noreferrer" title={social.name}>
+				<social.icon size={24} stroke={1.5} />
+				<span>{social.name}</span>
+			</a>
+		{/each}
+	</div>
 </div>
 
-<div class="social-buttons">
-	{#each links as link (link.name)}
-		<a href={link.url} target="_blank" rel="noopener noreferrer" title={link.name}>
-			<link.icon size={24} stroke={1.5} />
-			<span>{link.name}</span>
-		</a>
-	{/each}
+<div class="button-group">
+	<h2 class="fancy-heading">Links</h2>
+	<div class="social-buttons">
+		{#each links as link (link.name)}
+			<a href={link.url} target="_blank" rel="noopener noreferrer" title={link.name}>
+				<link.icon size={24} stroke={1.5} />
+				<span>{link.name}</span>
+			</a>
+		{/each}
+	</div>
 </div>
 
 <hr />
@@ -104,8 +118,14 @@
 	.social-buttons a :global(svg) {
 		flex-shrink: 0;
 	}
-
-	.social-buttons + .social-buttons {
-		margin-top: 1.5rem;
+	.bordered-image :global(img) {
+		border: 2px solid var(--arden-caramel);
+		box-sizing: border-box;
+	}
+	.button-group h2 {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
 	}
 </style>
