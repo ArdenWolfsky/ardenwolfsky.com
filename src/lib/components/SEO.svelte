@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { dev } from '$app/env';
 	let {
 		title,
 		description,
@@ -43,5 +44,23 @@
 
 	{#if noindex}
 		<meta name="robots" content="noindex" />
+	{/if}
+
+	{#if !dev}
+		<!-- Privacy-friendly analytics by Plausible -->
+		<script async src="https://plausible.canine.tools/js/pa-4A-bqWmgpdQk1wBPu8nPm.js"></script>
+		<script>
+			((window.plausible =
+				window.plausible ||
+				function () {
+					(plausible.q = plausible.q || []).push(arguments);
+				}),
+				(plausible.init =
+					plausible.init ||
+					function (i) {
+						plausible.o = i || {};
+					}));
+			plausible.init();
+		</script>
 	{/if}
 </svelte:head>
