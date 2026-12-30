@@ -18,6 +18,7 @@
 	src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/7ffc0c60-1654-4b34-a79b-414959393800/public"
 	alt="Arden sitting on a dock waving"
 	caption="Photo by <a href='https://www.furtrack.com/user/AndromedusWolf/photography'>AndromedusWolf</a>",
+	width="950px"
 />
 <hr />
 <p>My fursona is a red wolf who frequented my dreams since I was a kid. The wolf would press his head to mine and then I would become him. His colors reflect my favorite season, fall, and my favorite things to work with as a pastry chef (coffee, chocolate, raspberry puree, and pastry cream).</p>

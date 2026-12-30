@@ -47,7 +47,7 @@
 	<CenteredImage
 		src="https://imagedelivery.net/WG0vvpzHMcKj08eFQPOnJg/c8777c55-a86c-4691-ed84-656bc2de7d00/public"
 		alt="Arden in a champagne glass"
-		width="30%"
+		width="282px"
 	/>
 </div>
 
